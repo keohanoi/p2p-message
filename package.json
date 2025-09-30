@@ -1,0 +1,21 @@
+{
+  "name": "p2p-message-app",
+  "version": "1.0.0",
+  "description": "A peer-to-peer messaging application",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/signaling-server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "test": "cd client && npm test"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {},
+  "keywords": ["p2p", "messaging", "webrtc", "encryption"],
+  "author": "Developer",
+  "license": "MIT"
+}
